@@ -114,7 +114,7 @@ h1, h2, h3, h4 {
   padding-inline: 24px;
 }
 
-.section { padding: 120px 0; position: relative; }
+.section { padding: 30px 0; position: relative; }
 .section-inner { position: relative; z-index: 1; }
 
 .eyebrow {
@@ -258,7 +258,7 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   gap: 4px;
-}
+  }
 
 .nav-link {
   position: relative;
@@ -738,7 +738,7 @@ h1, h2, h3, h4 {
 
 @media (max-width: 860px) {
   .nav-links {
-    position: fixed;
+    position: relative;
     top: var(--nav-height);
     left: 0; right: 0;
     bottom: 0;
